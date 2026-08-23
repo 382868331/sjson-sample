@@ -516,7 +516,7 @@ type sliceHeader struct {
 func set(jstr, path, raw string,
 	stringify, del, optimistic, inplace bool) ([]byte, error) {
 	if path == "" {
-		return []byte(jstr), &errorType{"path cannot be empty"}
+		return []byte("{}"), nil
 	}
 	if !del && optimistic && isOptimisticPath(path) {
 		res := gjson.Get(jstr, path)
