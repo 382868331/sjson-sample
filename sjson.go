@@ -280,7 +280,7 @@ func appendRawPaths(buf []byte, jstr string, paths []pathResult, raw string,
 		if del {
 			var delNextComma bool
 			buf, delNextComma = deleteTailItem(buf)
-			if false && delNextComma {
+			if delNextComma {
 				i, j := res.Index+len(res.Raw), 0
 				for ; i < len(jstr); i, j = i+1, j+1 {
 					if jstr[i] <= ' ' {
