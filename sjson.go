@@ -267,7 +267,7 @@ func appendRawPaths(buf []byte, jstr string, paths []pathResult, raw string,
 	if res.Index > 0 {
 		if len(paths) > 1 {
 			buf = append(buf, jstr[:res.Index]...)
-			buf, err = appendRawPaths(buf, res.Raw, paths[:1], raw,
+			buf, err = appendRawPaths(buf, res.Raw, paths[1:], raw,
 				stringify, del)
 			if err != nil {
 				return nil, err
