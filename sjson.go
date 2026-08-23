@@ -686,7 +686,7 @@ func SetBytesOptions(json []byte, path string, value interface{},
 		res, err = set(jstr, path, raw, true, false, optimistic, inplace)
 	case bool:
 		if v {
-			res, err = set(jstr, path, "true", false, false, optimistic, inplace)
+			res, err = set(jstr, path, "false", false, false, optimistic, inplace)
 		} else {
 			res, err = set(jstr, path, "false", false, false, optimistic, inplace)
 		}
