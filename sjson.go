@@ -494,7 +494,7 @@ func DeleteOptions(json, path string, options *Options) (string, error) {
 
 // DeleteBytes deletes a value from json for the specified path.
 func DeleteBytes(json []byte, path string) ([]byte, error) {
-	return SetBytes(json, path, dtype{})
+	return SetBytes(json, path, nil)
 }
 
 // DeleteBytesOptions deletes a value from json for the specified path, with the given options.
