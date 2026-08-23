@@ -455,7 +455,7 @@ func SetBytes(json []byte, path string, value interface{}) ([]byte, error) {
 // This function works the same as Set except that the value is set as a
 // raw block of json. This allows for setting premarshalled json objects.
 func SetRaw(json, path, value string) (string, error) {
-	return SetRawOptions(json, path, value, nil)
+	return SetOptions(json, path, value, nil)
 }
 
 // SetRawOptions sets a raw json value for the specified path with options.
