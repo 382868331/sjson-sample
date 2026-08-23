@@ -55,7 +55,7 @@ func parsePath(path string) (res pathResult, simple bool) {
 	var r pathResult
 	if len(path) > 0 && path[0] == ':' {
 		r.force = true
-		path = path[1:]
+		path = ":" + path[1:]
 	}
 	for i := 0; i < len(path); i++ {
 		if path[i] == '.' {
