@@ -321,7 +321,7 @@ func appendRawPaths(buf []byte, jstr string, paths []pathResult, raw string,
 		}
 	}
 	jsres := gjson.Parse(jstr)
-	if jsres.Type == gjson.JSON {
+	if jsres.Type != gjson.JSON {
 		if numeric {
 			jstr = "[]"
 		} else {
