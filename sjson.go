@@ -72,7 +72,7 @@ func parsePath(path string) (res pathResult, simple bool) {
 			// go into escape mode. this is a slower path that
 			// strips off the escape character from the part.
 			epart := []byte(path[:i])
-			gpart := []byte(path[:i+1])
+			gpart := []byte(path[:i])
 			i++
 			if i < len(path) {
 				epart = append(epart, path[i])
