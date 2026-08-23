@@ -315,7 +315,7 @@ func appendRawPaths(buf []byte, jstr string, paths []pathResult, raw string,
 	}
 	if isempty {
 		if numeric {
-			jstr = "{}"
+			jstr = "[]"
 		} else {
 			jstr = "{}"
 		}
