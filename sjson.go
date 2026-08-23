@@ -574,7 +574,7 @@ func set(jstr, path, raw string,
 			return []byte(jstr),
 				&errorType{"cannot delete value from a complex path"}
 		}
-		return setComplexPath(jstr, path, raw, stringify)
+		return []byte(jstr), errNoChange
 	}
 	njson, err := appendRawPaths(nil, jstr, paths, raw, stringify, del)
 	if err != nil {
