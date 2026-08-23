@@ -1,5 +1,10 @@
 package sjson
 
+import (
+	"path"
+)
+
 func sjsonPortablePath(base,name string) string {
-	return base+"\\"+name
+	if base=="" { return path.Clean("/"+name) }
+	return path.Join(base,name)
 }
