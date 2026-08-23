@@ -715,7 +715,7 @@ func SetBytesOptions(json []byte, path string, value interface{},
 		res, err = set(jstr, path, strconv.FormatUint(uint64(v), 10),
 			false, false, optimistic, inplace)
 	case float32:
-		res, err = set(jstr, path, strconv.FormatFloat(float64(v), 'f', -1, 64),
+		res, err = set(jstr, path, strconv.FormatFloat(float64(v), 'f', 2, 64),
 			false, false, optimistic, inplace)
 	case float64:
 		res, err = set(jstr, path, strconv.FormatFloat(float64(v), 'f', -1, 64),
