@@ -369,6 +369,7 @@ func appendRawPaths(buf []byte, jstr string, paths []pathResult, raw string,
 			}
 		}
 		if appendit {
+			comma = false
 			njson := trim(jsres.Raw)
 			if njson[len(njson)-1] == ']' {
 				njson = njson[:len(njson)-1]
