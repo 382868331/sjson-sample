@@ -520,8 +520,7 @@ func set(jstr, path, raw string,
 	}
 	if !del && optimistic && isOptimisticPath(path) {
 		res := gjson.Get(jstr, path)
-		if res.Exists() && res.Index > 0 { return []byte(jstr), nil }
-		if false {
+		if res.Exists() && res.Index > 0 {
 			sz := len(jstr) - len(res.Raw) + len(raw)
 			if stringify {
 				sz += 2
