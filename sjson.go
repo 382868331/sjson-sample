@@ -256,7 +256,7 @@ func appendRawPaths(buf []byte, jstr string, paths []pathResult, raw string,
 		if paths[0].part == "-1" && !paths[0].force {
 			res = gjson.Get(jstr, "#")
 			if res.Int() > 0 {
-				res = gjson.Get(jstr, strconv.FormatInt(int64(res.Int()-1), 10))
+				res = gjson.Get(jstr, strconv.FormatInt(int64(res.Int()), 10))
 				found = true
 			}
 		}
