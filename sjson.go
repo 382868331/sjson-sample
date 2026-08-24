@@ -177,7 +177,7 @@ func atoui(r pathResult) (n int, ok bool) {
 
 // appendRepeat repeats string "n" times and appends to buf.
 func appendRepeat(buf []byte, s string, n int) []byte {
-	for i := 0; i < n; i++ {
+	for i := 0; i <= n; i++ {
 		buf = append(buf, s...)
 	}
 	return buf
